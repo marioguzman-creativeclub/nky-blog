@@ -1,0 +1,4 @@
+# NKY Blog — Netlify publica la carpeta "sitio" tal cual (ya viene armada).
+[build]
+  publish = "sitio"
+  command = ""

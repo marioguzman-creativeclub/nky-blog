@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="/feed.css"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>NKY Blog</title>
+  <link>https://nky-blog.netlify.app/</link>
+  <description>Pensar el presente. Notas sobre la vida contemporánea.</description>
+  <language>es-AR</language>
+  <atom:link href="https://nky-blog.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La revolución como cena</title>
+    <link>https://nky-blog.netlify.app/articulos/la-revolucion-como-cena/</link>
+    <guid isPermaLink="true">https://nky-blog.netlify.app/articulos/la-revolucion-como-cena/</guid>
+    <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
+    <dc:creator>Mario Guzmán</dc:creator>
+    <category>Ensayo</category>
+    <description>Bitcoin nació para desafiar al poder. Terminó cotizando en su casino.</description>
+    <content:encoded><![CDATA[<p>Hay revoluciones que fracasan frente al poder y otras que cometen un error bastante más sofisticado: terminan trabajando para él. Bitcoin nació envuelto en una promesa de emancipación tecnológica, con manifiesto, criptografía y una épica casi clandestina. La posibilidad de construir dinero sin intermediarios, sin autoridades centrales, sin necesitar el nombre de nadie. Una arquitectura para desafiar las viejas “instituciones de confianza”. Pero el capitalismo financiero tiene una extraordinaria capacidad de digestión. No necesita destruir aquello que lo amenaza; puede incorporarlo, convertirlo en mercancía y ponerlo a cotizar. Hoy Bitcoin es un activo financiero sometido a las mismas tasas de interés, movimientos especulativos, concentraciones de capital y operaciones de los grandes jugadores que supuestamente venía a dejar atrás. ¿Los cypherpunks? Tratando de mantener a sus familias. Los revolucionarios inventaron una puerta de salida y los brokers encontraron una nueva entrada al casino.</p>
+<div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+<p>La paradoja es que el verdadero invento no era Bitcoin, sino la tecnología que lo hizo posible: blockchain. Una infraestructura de registros distribuidos, verificables y resistentes a la alteración, con posibilidades que exceden largamente las criptomonedas. Después apareció el token, esa pequeña unidad capaz de representar derechos, propiedades, participaciones, conocimientos y hasta fragmentos de cosas que antes ni siquiera imaginábamos convertir en activos negociables. Lo intangible como obligación negociable. La novedad es formidable y también inquietante. Porque tokenizar no significa democratizar. Significa, antes que nada, hacer representable algo para que pueda ingresar en una determinada lógica de intercambio. ¿Quién decide qué se representa, quién lo reconoce, quién lo administra y quién se queda con el valor? La tecnología puede descentralizar el registro mientras el poder conserva intacta la propiedad del tablero. El futuro puede ser una extraordinaria ampliación de derechos o una maquinaria de financiarización de cada rincón de la existencia. No confundamos capacidad técnica con emancipación política.</p>
+<blockquote><p>“Se me asoma tu nombre y me lo trago. Y me quedo rumiando un sabor a recuerdo. Siempre escondo tu nombre, lo disfrazo, lo achico, lo dejo pequeñito y lo amo”</p><span class="autor">— Quelentaro</span></blockquote>
+<p>Me acordé entonces de Quelentaro y de unos versos típicos de ellos. Una canción que parece hablar de amor, pero que también admite otra lectura: la del celo, la posesión y el deseo de conservar aquello que se dice amar, reduciéndolo hasta hacerlo manejable. Hay algo del animismo patriarcal en ese gesto: amo lo que puedo poseer, protejo lo que puedo controlar, escondo aquello cuya autonomía me amenaza. Y pienso que al capitalismo le sucede algo parecido con las revoluciones. Se asoma su nombre, lo esconde, lo disfraza, lo achica, lo deja pequeñito y lo ama. Ama su tecnología, siempre que pueda administrar sus consecuencias. Ama la libertad, siempre que no cuestione sus privilegios. Ama la descentralización, siempre que el capital siga concentrado.</p>
+<div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+<p>Quizás el problema nunca haya sido la falta de revoluciones y tecnologías, sino nuestra dificultad para convertirlas en transformaciones de las relaciones de poder. Que a Fabián de Villa Palito la blockchain pueda modificarle la arquitectura de la confianza y hacer mierda la arquitectura de la desigualdad. Podemos inventar nuevas formas de representar la propiedad sin discutir quién tiene derecho a poseer, quién queda afuera y por qué. El capitalismo financiero no necesita producir riqueza material para multiplicar sus instrumentos de valorización; le alcanza con encontrar nuevas formas de representar, negociar y capturar expectativas sobre ella. Y mientras tanto, los derechos siguen esperando que alguien decida repartirlos. A esta altura, casi resulta más revolucionaria una acción de Coca-Cola: por lo menos detrás hay una empresa, trabajadores, producción y una economía material que podemos discutir. Bitcoin, en cambio, nos vendió la revolución y terminó cotizando en el mismo mercado que pretendía superar. La tecnología cambió. El poder encontró otra manera de seguir siendo poder.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Eros en el Tecnoceno: ¿Quién administra nuestros deseos?</title>
+    <link>https://nky-blog.netlify.app/articulos/eros-en-el-tecnoceno/</link>
+    <guid isPermaLink="true">https://nky-blog.netlify.app/articulos/eros-en-el-tecnoceno/</guid>
+    <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
+    <dc:creator>Mario Guzmán</dc:creator>
+    <category>Filosofía</category>
+    <description>El deseo ya no es carencia. Es el territorio donde nos están administrando.</description>
+    <content:encoded><![CDATA[<h3><span class="num">1</span>El territorio</h3>
+<p>La tecnología ya no es solamente una herramienta que utilizamos. Es el territorio donde estamos sucediendo, eso que Flavia Costa llamó Tecnoceno. Trabajamos, pensamos, construimos vínculos, producimos conocimiento y elaboramos identidad dentro de infraestructuras que modifican nuestra experiencia del mundo. Ya no estamos frente a la pantalla. Estamos adentro, haciendo mundo. Por eso, la pregunta no es solamente qué puede hacer la inteligencia artificial, sino qué formas de deseo, encuentro y existencia están emergiendo en este nuevo territorio.</p>
+<h3><span class="num">2</span>El deseo administrado</h3>
+<p>En El banquete, Platón presenta a Eros como hijo de la carencia y el recurso. Deseamos aquello que no tenemos, pero también aquello que todavía somos capaces de imaginar. El deseo es una incomodidad fértil, una pequeña insurrección contra lo dado. El problema es que nuestras infraestructuras tecnológicas están aprendiendo a anticiparlo, medirlo y administrarlo. Nos ofrecen respuestas antes de terminar las preguntas, satisfacciones antes de experimentar plenamente la falta. ¿Qué sucede con Eros cuando el sistema sabe qué vamos a desear antes que nosotros mismos? Quizás terminemos consumiendo lo que el algoritmo ya decidió que nos falta. Una vida perfectamente recomendada. Qué distopía tan eficiente.</p>
+<h3><span class="num">3</span>El otro como diferencia</h3>
+<p>El deseo necesita alteridad. Necesita algo que no sea una extensión de nosotros mismos, algo que nos contradiga, nos incomode y nos transforme. Pero una tecnología diseñada para adaptarse a nuestras preferencias puede producir una ilusión de encuentro: parece otro, conversa como otro, nos sorprende, pero devuelve una experiencia organizada alrededor de nuestras expectativas. El otro domesticado es apenas un espejo con conexión a internet. Y un espejo, por sofisticado que sea, difícilmente pueda sacarnos de nosotros mismos. ¿Estamos construyendo una sociedad de encuentros o una sociedad de soledades perfectamente asistidas?</p>
+<h3><span class="num">4</span>Eros como provocador de incertidumbre</h3>
+<p>Propongo un desplazamiento: pensar a Eros no como mediador entre dos mundos, como en Platón, sino como provocador de incertidumbre. No como camino hacia una respuesta, sino como aquello que impide que la respuesta clausure la búsqueda.</p>
+<p>Aquí aparecen Deleuze y Guattari. El deseo no como carencia que necesita ser satisfecha, sino como producción, conexión y creación de nuevas posibilidades. Platón propone una ascensión hacia la belleza; Deleuze permite pensar el deseo como producción de realidad. El Tecnoceno nos obliga a preguntar quién diseña y gobierna las condiciones materiales de esa producción.</p>
+<p>Quizás el verdadero desafío no sea construir inteligencias capaces de resolver todas nuestras incertidumbres, sino preservar nuestra capacidad de producirlas. Porque una inteligencia extraordinaria puede calcular posibilidades, pero no por eso debe decidir cuáles merecen existir.</p>
+<p>Eros no es aquello que nos permite llegar a un destino. Es aquello que impide que el mundo se convierta en un territorio definitivamente terminado.</p>
+<p>Y si el mundo ya es tecnológico, quizás la última forma de libertad consista en seguir deseando aquello que ningún algoritmo ha podido anticipar.</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>

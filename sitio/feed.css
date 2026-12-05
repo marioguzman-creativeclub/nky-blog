@@ -1,0 +1,22 @@
+/* NKY Blog — cómo se ve el RSS cuando alguien lo abre en el navegador.
+   Las apps lectoras ignoran este archivo. */
+@namespace content url("http://purl.org/rss/1.0/modules/content/");
+@namespace dc url("http://purl.org/dc/elements/1.1/");
+@namespace atom url("http://www.w3.org/2005/Atom");
+
+rss{display:block;background:#E8E0D0;font-family:'Inter Tight',Arial,Helvetica,sans-serif;color:#111;padding:0;margin:0;min-height:100vh}
+channel{display:block;max-width:430px;margin:0 auto;background:#F2EBDD;border:3px solid #111;min-height:100vh;padding-bottom:30px;position:relative;overflow:hidden}
+channel::before{content:"";display:block;position:absolute;top:-70px;right:-60px;width:220px;height:220px;border-radius:50%;background:#E63A1F}
+channel > title{display:block;position:relative;font-size:52px;line-height:.92;letter-spacing:-2px;font-weight:800;padding:28px 24px 0;width:200px}
+channel > description{display:block;position:relative;margin:18px 24px 0;font-size:17px;line-height:1.35}
+channel > description::after{content:"Esto es el RSS del blog: una dirección para seguirlo desde una app lectora de noticias (Feedly, Reeder, NetNewsWire, Inoreader). Copiá la dirección de esta página, pegala en tu app y vas a recibir cada nota nueva. Abajo, las últimas notas.";display:block;margin-top:18px;padding:16px;background:#111;color:#F2EBDD;font-size:14px;line-height:1.5;font-weight:700}
+channel > link,channel > language,atom|link{display:none}
+item{display:flex;flex-direction:column;position:relative;background:#fff;margin:14px 22px 0;padding:18px;border-left:10px solid #E63A1F}
+item:nth-of-type(even){border-left-color:#2747A8}
+item > category{order:1;display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#E63A1F;font-weight:800}
+item > pubDate{order:2;display:none;font-size:11px;letter-spacing:.5px;color:#666;font-weight:700;margin-top:4px}
+item > title{order:3;display:block;font-size:22px;line-height:1.1;font-weight:800;margin:8px 0 6px;letter-spacing:-.4px}
+item > description{order:4;display:block;font-family:Georgia,serif;font-style:italic;font-size:16px;line-height:1.4;color:#333}
+dc|creator{order:5;display:block;margin-top:10px;font-size:12px;font-weight:800}
+item > link{order:6;display:block;margin-top:10px;font-size:12px;color:#E63A1F;font-weight:700;word-break:break-all}
+item > guid,content|encoded{display:none}
