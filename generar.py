@@ -329,8 +329,10 @@ def seguir_html():
 </div>
 <div class="feed-caja"><code>{feed}</code><button data-copiar-texto="{feed}">Copiar</button></div>
 <div class="texto">
-<h3>En el iPhone</h3>
-<p>Abrí el blog en Safari, tocá Compartir y elegí «Agregar a pantalla de inicio». Queda como una app más, con el ícono NKY.</p>
+<h3>En el celular, como una app</h3>
+<p><b>iPhone:</b> abrí el blog en Safari, tocá Compartir y elegí «Agregar a pantalla de inicio».</p>
+<p><b>Android:</b> abrí el blog en Chrome, tocá el menú de los tres puntos (⋮) y elegí «Agregar a la pantalla principal» o «Instalar app».</p>
+<p>En los dos casos queda como una app más, con el ícono NKY y a pantalla completa.</p>
 <h3>En redes</h3>
 <p>Las notas también se anuncian en X e Instagram.</p>
 </div>"""
