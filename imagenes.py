@@ -63,7 +63,10 @@ def tarjeta_nota(n):
 
     # Título: achicar hasta que entre en 4 líneas
     fb = fuente("newsreader-latin-400-italic.ttf", 32)
-    lineas_b = envolver(d, n["bajada"], fb, ancho)[:2]
+    lineas_b = envolver(d, n["bajada"], fb, ancho)
+    if len(lineas_b) > 3:  # bajadas largas: hasta 3 líneas, con puntos suspensivos
+        lineas_b = lineas_b[:3]
+        lineas_b[-1] = lineas_b[-1].rstrip(" ,.;:") + "…"
     for tam in (78, 70, 62, 56, 50, 44):
         ft = fuente("inter-tight-latin-800-normal.ttf", tam)
         lineas = envolver(d, n["titulo"], ft, ancho)
