@@ -47,4 +47,6 @@ Srnicek imagina a Europa liderando una coalición de potencias medias con India,
 
 ---
 
+Serie «Los dueños» · 2 de 3. Viene de [«El intervalo tiene dueño»](https://nky-blog.netlify.app/articulos/el-intervalo-tiene-dueno/) y sigue en [«Un café con Peter Thiel»](https://nky-blog.netlify.app/articulos/un-cafe-con-peter-thiel/).
+
 Fuente: [«Entrevista a Nick Srnicek: “Argentina se encuentra en un espacio de oportunidad en materia de IA”»](https://panamarevista.com/entrevista-a-nick-srnicek-argentina-se-encuentra-en-un-espacio-de-oportunidad-en-materia-de-ia/), *Panamá Revista*, 3 de diciembre de 2026.

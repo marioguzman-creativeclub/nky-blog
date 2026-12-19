@@ -51,4 +51,6 @@ Nada, hice esto que es mi *“mal trabajo”*, tan solo para que lean este ARTÍ
 
 ---
 
+Serie «Los dueños» · 1 de 3. Sigue en [«La pila tiene dueño»](https://nky-blog.netlify.app/articulos/la-pila-tiene-dueno/).
+
 Fuente: Carolyn Christov-Bakargiev, [«The Angelic-Agentic Dimension: Prolegomena to a Twenty-First-Century Theory of Subjectivity»](https://www.e-flux.com/journal/167/6776959), *e-flux Journal*, n.º 167, noviembre de 2026.
